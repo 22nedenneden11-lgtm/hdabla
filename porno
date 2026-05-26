@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XXX Turkish - Ücretsiz Porno</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f0f0f;
+            color: #fff;
+        }
+        header {
+            background: #1a1a1a;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #ff0088;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff0088;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        .hero {
+            height: 500px;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/id/1015/1920/1080') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .categories {
+            padding: 30px 20px;
+            background: #1a1a1a;
+        }
+        .cat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+        .cat-item {
+            background: #222;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .cat-item:hover {
+            transform: scale(1.05);
+            background: #ff0088;
+        }
+        .videos {
+            padding: 30px 20px;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .video-card {
+            background: #1a1a1a;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+        .video-card:hover {
+            transform: translateY(-8px);
+        }
+        .thumbnail {
+            height: 180px;
+            background: #333;
+            position: relative;
+        }
+        .thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .duration {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            background: rgba(0,0,0,0.8);
+            padding: 3px 8px;
+            font-size: 12px;
+            border-radius: 3px;
+        }
+        .info {
+            padding: 12px;
+        }
+        .info h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        footer {
+            background: #0a0a0a;
+            padding: 30px;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">XXX TURK</div>
+        <nav>
+            <a href="#">Ana Sayfa</a>
+            <a href="#">Kategoriler</a>
+            <a href="#">Canlı Yayın</a>
+            <a href="#">En Yeni</a>
+            <a href="#">En İyi</a>
+        </nav>
+        <div>
+            <input type="text" placeholder="Porno ara..." style="padding:8px 15px; width:250px; border:none; border-radius:20px;">
+        </div>
+    </header>
+
+    <div class="hero">
+        <div>
+            <h1>EN SICAK TÜRK PORNOSU</h1>
+            <p>Ücretsiz HD Porno Videolar • Her Gün Yeni İçerik</p>
+            <button onclick="alert('Hoş geldin! 🔥')" style="padding:15px 40px; font-size:18px; background:#ff0088; border:none; border-radius:30px; margin-top:20px; cursor:pointer;">
+                HEMEN İZLE
+            </button>
+        </div>
+    </div>
+
+    <div class="categories">
+        <h2 style="margin-bottom:20px; color:#ff0088;">Kategoriler</h2>
+        <div class="cat-grid">
+            <div class="cat-item">Türk Milf</div>
+            <div class="cat-item">Amatör Türk</div>
+            <div class="cat-item">Lesbian</div>
+            <div class="cat-item">Anal</div>
+            <div class="cat-item">Blowjob</div>
+            <div class="cat-item">Teen</div>
+            <div class="cat-item">Public</div>
+            <div class="cat-item">Creampie</div>
+        </div>
+    </div>
+
+    <div class="videos">
+        <h2 style="margin-bottom:20px; color:#ff0088;">Popüler Videolar</h2>
+        <div class="video-grid">
+            
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://picsum.photos/id/237/300/180" alt="video">
+                    <div class="duration">12:45</div>
+                </div>
+                <div class="info">
+                    <h3>Türk Kız İlk Defa Siktirdi</h3>
+                    <p>245K izlenme • 2 gün önce</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://picsum.photos/id/201/300/180" alt="video">
+                    <div class="duration">08:22</div>
+                </div>
+                <div class="info">
+                    <h3>Evde Gizli Çekim - Karım ve Komşu</h3>
+                    <p>189K izlenme • 5 saat önce</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://picsum.photos/id/133/300/180" alt="video">
+                    <div class="duration">23:10</div>
+                </div>
+                <div class="info">
+                    <h3>Ofiste Sekreterle Sert Seks</h3>
+                    <p>312K izlenme • 1 hafta önce</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="thumbnail">
+                    <img src="https://picsum.photos/id/180/300/180" alt="video">
+                    <div class="duration">15:33</div>
+                </div>
+                <div class="info">
+                    <h3>Grup Seks Partisi İstanbul</h3>
+                    <p>421K izlenme • 3 gün önce</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Bu site sadece demo amaçlıdır. Tüm videolar placeholder'dır.</p>
+        <p>© 2026 XXX Turkish - Yetişkin İçerik Sitesi</p>
+    </footer>
+
+</body>
+</html>
